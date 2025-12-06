@@ -1,0 +1,35 @@
+﻿  Source.cpp
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(390,19): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(973,41): warning C4244: 'argument': conversion from '_Rep' to 'int', possible loss of data
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(973,41): warning C4244:         with
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(973,41): warning C4244:         [
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(973,41): warning C4244:             _Rep=__int64
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(973,41): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(980,41): warning C4244: 'argument': conversion from '_Rep' to 'int', possible loss of data
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(980,41): warning C4244:         with
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(980,41): warning C4244:         [
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(980,41): warning C4244:             _Rep=__int64
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(980,41): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(987,41): warning C4244: 'argument': conversion from '_Rep' to 'int', possible loss of data
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(987,41): warning C4244:         with
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(987,41): warning C4244:         [
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(987,41): warning C4244:             _Rep=__int64
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(987,41): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(994,41): warning C4244: 'argument': conversion from '_Rep' to 'int', possible loss of data
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(994,41): warning C4244:         with
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(994,41): warning C4244:         [
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(994,41): warning C4244:             _Rep=__int64
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Header.h(994,41): warning C4244:         ]
+  (compiling source file 'Source.cpp')
+  
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Source.cpp(71,16): warning C4101: 'a': unreferenced local variable
+D:\Programming Projects\Car Game DSA\22I_8796_DS_PROJECT\22I_8796_DS_PROJECT\Source.cpp(71,18): warning C4101: 'b': unreferenced local variable
+LINK : fatal error LNK1104: cannot open file 'sfml-graphics-d.lib'
